@@ -1,0 +1,6 @@
+services:
+  - type: web
+    runtime: static
+    name: tsfm-leakage-audit
+    buildCommand: echo "static"
+    staticPublishPath: ./site
